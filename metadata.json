@@ -1,0 +1,8 @@
+{
+  "name": "Remix PerStyle AI",
+  "description": "AI-powered sustainable fashion and digital wardrobe management platform for customers, sellers, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

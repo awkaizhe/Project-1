@@ -1,0 +1,23 @@
+# secrets: never upload these
+.env
+.env.*
+!.env.example
+
+# dependencies and build output
+node_modules/
+build/
+dist/
+coverage/
+
+# Python virtual environment and caches
+ai-service/venv/
+venv/
+__pycache__/
+*.pyc
+
+# uploaded user photos and local files
+data/uploads/
+uploads/
+*.log
+.DS_Store
+*.tar.gz
