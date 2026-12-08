@@ -100,10 +100,6 @@ Never commit your real `.env` file. It is ignored by `.gitignore`.
 | `npm run lint` | TypeScript type check |
 | `npm run build` then `npm start` | Production build and run |
 
-## Security notes
-
-Passwords are hashed with bcrypt; sessions use an HttpOnly cookie; every protected route checks the role on the server; inputs are validated with Zod; SQL uses parameterised queries; uploads are limited to JPEG/PNG/WEBP up to 5 MB with random file names; sign-in and AI endpoints are rate limited. Use HTTPS for any public deployment.
-
 ## Known limitations
 
 - Payment is a demonstration only; no real payment is processed.
